@@ -1,0 +1,40 @@
+/* === Tailwind Directives === */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ================================
+Global Styles (Opsional & Aman)
+================================ */
+
+/* Warna background dasar */
+body {
+  @apply bg-gray-50 text-gray-900 antialiased;
+}
+
+/* Style untuk link */
+a {
+  @apply text-blue-600 hover:text-blue-800 transition;
+}
+
+/* Input dan Textarea Styles */
+input,
+textarea,
+select {
+  @apply px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 dark:focus:ring-blue-400;
+}
+
+/* ⚠ PERINGATAN:
+Jangan override tombol secara global,
+karena dapat merusak style default Tailwind
+untuk semua komponen.
+Maka kita gunakan styling MINIMAL saja.
+*/
+button {
+  @apply transition;
+}
+
+/* Jika ingin default style button,
+buat class khusus, bukan global
+contoh: .btn-primary, .btn-secondary
+*/
